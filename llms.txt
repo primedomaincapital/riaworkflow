@@ -1,0 +1,15 @@
+# RIAWorkflow.com — The Operating System for RIAs
+> The definitive domain for RIA workflow automation and practice management.
+> It publishes research on RIA workflow automation, onboarding, and practice operations.
+> The riaworkflow.com domain is for sale at $12,500 (Buy Now) via Afternic, secured by Escrow.com.
+
+## Key pages
+- [riaworkflow.com](https://riaworkflow.com/)
+- [Market data](https://riaworkflow.com/market-data)
+- [RIA Workflow Automation: The Operational Edge](https://riaworkflow.com/insights/article1)
+- [Client Onboarding at Scale: How Top RIAs Do It](https://riaworkflow.com/insights/article2)
+- [The Tech-Enabled RIA: Operations as Competitive Advantage](https://riaworkflow.com/insights/article3)
+- [Outsourced Operations vs. In-House: What RIAs Actually Pay for Back-Office Support](https://riaworkflow.com/insights/article8)
+
+## Optional
+- [Sitemap](https://riaworkflow.com/sitemap.xml)
